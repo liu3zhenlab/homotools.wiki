@@ -1,4 +1,3 @@
-# geneseq
 In many scenarios, we have a gene name and would like to extract gene sequences, including sequences of genes, transcripts, and coding regions. I will use a maize gene as an example.
 
 ## required data
