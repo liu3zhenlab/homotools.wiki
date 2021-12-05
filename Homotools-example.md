@@ -17,9 +17,11 @@ source_gtf=Zea_mays.B73_RefGen_v4.46.gtf
 source_seq_dir=1o_geneseq
 
 # fas extraction
-geneseq --fas $source_ref \
+geneseq \
+    --fas $source_ref \
     --gtf $source_gtf \
     --gene $gene \
+    --prefix $source_seq_dir
 ```
 ## outputs
 Four files below were extracted from reference and GTF files:
