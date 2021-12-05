@@ -1,1 +1,3 @@
-Welcome to the homotools wiki!
+Hi, thank you for your interest in the package homotools. The goal of this suite of scripts is to ease sequence retrieval of homologs and comparisons among them from multiple genomes. This wiki will show you some examples to use modules in homotools.
+
+The geneseq page gives an example how to extract sequence or gene annotation. The homocomp page shows how to run homologous searching and plot alignment comparison between two homologous sequences. You can run [homocomp](homocomp) multiple times to extract homologs of interest from multiple genomes. These homologous sequences can input to [homograph](homograph) for clustering and alignment visualization. Representative homologs can be stacked through the script [homostack](homostack].
