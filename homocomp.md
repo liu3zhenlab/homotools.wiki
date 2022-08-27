@@ -1,12 +1,30 @@
 
 ## required data
-1. gene name (Zm00001d002425)
-2. reference genome (B73Ref4.fa)
-3. gene annotation (Zea_mays.B73_RefGen_v4.46.gtf)
+1. a query sequence
+2. a BED file containing features of the query sequence (optional)
+3. a blast database
+
+*Notes*  
+If the query sequence is a gene sequence, both 1 and 2 can be obtained from the [**geneseq**](homotools/geneseq) output.  
+The blast database can be produced by the following script.
+```
+makeblastdb -in <seq> --dbtype nucl
+```
 
 ## running code
-Once we have these required data, we can run [**homocomp**](homotools/homocomp).
+Required datasets 1&2 can be obtained from the [**geneseq**](homotools/geneseq) output. Once we have these required data, we can run [**homocomp**](homotools/homocomp).
+```
+query=../2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
+query_bed=../2_geneseq/1o_geneseq/1o_geneseq.4.pos.adjusted.gtf.bed
+ref_db=../1_data/blastDB/A188
+prefix=1o_homocomp_1
 
+perl ../../../homocomp \
+	--prefix 
+	--query $query \
+	--qrybed $query_bed \
+	--db $ref_db
+```
 
 # input data
 
