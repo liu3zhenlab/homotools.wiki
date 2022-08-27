@@ -1,22 +1,21 @@
 In many scenarios, we have a gene name and would like to extract gene sequences, including sequences of genes, transcripts, and coding regions. I will use a maize gene as an example.
 
 ## required data
-1. gene name (Zm00001d002425)
-2. reference genome (B73Ref4.fa)
-3. gene annotation (Zea_mays.B73_RefGen_v4.46.gtf)
+1. gene name (Zm00001eb001720) # knox1
+2. reference genome (B73.fasta)
+3. gene annotation (B73.gtf)
 
 ## running code
 Once we have these required data, we can run [**geneseq**](homotools/geneseq) to extract related data.
 ```
-
 # input data
-gene=Zm00001d002425
-source_ref=B73Ref4.fa
-source_gtf=Zea_mays.B73_RefGen_v4.46.gtf
+gene=Zm00001eb001720
+source_ref=../1_data/genome/B73.fasta
+source_gtf=../1_data/gtf/B73.gtf
 source_seq_dir=1o_geneseq
 
 # fas extraction
-geneseq \
+../../../geneseq \
     --fas $source_ref \
     --gtf $source_gtf \
     --gene $gene \
@@ -25,10 +24,10 @@ geneseq \
 ## outputs
 Four files below were extracted from reference and GTF files:
 ```
-1o_geneseq.1.Zm00001d002425.fasta
-1o_geneseq.2.Zm00001d002425.length
-1o_geneseq.3.Zm00001d002425.original.bed
-1o_geneseq.3.Zm00001d002425.original.gtf
+1o_geneseq.1.Zm00001eb001720.fasta
+1o_geneseq.2.Zm00001eb001720.length
+1o_geneseq.3.Zm00001eb001720.original.bed
+1o_geneseq.3.Zm00001eb001720.original.gtf
 ```
 In addition, two directories were produced. One including GTF and BED files with new coordinates adjusted to the extracted genomic sequence of the gene. The other contains genomic sequences with exon sequences capitalized and coding sequences bolded. The coding sequencing was implemented with the Markdown format with "**". Therefore, the file needs to be opened as a Markdown file to see bold highlights.
 ```
