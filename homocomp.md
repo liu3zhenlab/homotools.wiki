@@ -27,7 +27,7 @@ perl homocomp \
 
 ### output from run 1
 
-<img src="wikiexample/images/1o_homocomp.o2.filt.alnplot.pdf" alt="alnplot_1" width=850 />
+<img src="wikiexample/images/1o_homocomp.o2.filt.alnplot.png" alt="alnplot_1" width=850 />
 
 ## run 2
 ### codes of run 2
