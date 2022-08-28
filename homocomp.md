@@ -49,6 +49,6 @@ perl homocomp \
 ```
 ### output from run 2
 
-<img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/2o_homocomp.o2.filt.alnplot.png" alt="alnplot_1" width=450 />
+<img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/2o_homocomp.o2.filt.alnplot.pdf" alt="alnplot_2" width=450 />
 
 ## other options
