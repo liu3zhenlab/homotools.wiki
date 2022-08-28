@@ -1,34 +1,53 @@
+The script [**homocomp**](homotools/homocomp) implements homologous searching and visualization of the comparison. With a query gene sequence, homologous sequences can be identified in a genome. The homologous gene could be found if a related GTF is supplied. The alignment between two homologous regions are plotted.
 
 ## required data
 1. a query sequence
-2. a BED file containing features of the query sequence (optional)
-3. a blast database
+2. a blast database
 
-*Notes*  
-If the query sequence is a gene sequence, both 1 and 2 can be obtained from the [**geneseq**](homotools/geneseq) output.  
+**Notes**  
 The blast database can be produced by the following script.
 ```
 makeblastdb -in <seq> --dbtype nucl
 ```
 
-## running code
-Required datasets 1&2 can be obtained from the [**geneseq**](homotools/geneseq) output. Once we have these required data, we can run [**homocomp**](homotools/homocomp).
-```
-query=../2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
-query_bed=../2_geneseq/1o_geneseq/1o_geneseq.4.pos.adjusted.gtf.bed
-ref_db=../1_data/blastDB/A188
-prefix=1o_homocomp_1
+## run 1
+If the query sequence is from a gene, [**geneseq**](homotools/geneseq) can help retrieve data. In this case, the Zm00001eb001720 sequence extracted is used to find a matched region in A188.
 
-perl ../../../homocomp \
-	--prefix 
+### code of run 1
+```
+query=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
+ref_db=wikiexample/1_data/blastDB/A188
+prefix=1o_homocomp
+
+perl homocomp \
+	--prefix $prefix \
 	--query $query \
-	--qrybed $query_bed \
 	--db $ref_db
 ```
 
-# input data
+### output from run 1
 
+<img src="wikiexample/1o_homocomp/1o_homocomp.o2.filt.alnplot.pdf" alt="alnplot_1" width=850 />
 
-## outputs
+## run 2
+### codes of run 2
+```
+query=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
+query_bed=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.4.pos.adjusted.gtf.bed/Zm00001eb001720_T001.adjusted.bed
+ref_db=wikiexample/1_data/blastDB/A188
+ref_name=A188
+target_gtf=wikiexample/1_data/gtf/A188.gtf
+prefix=2o_homocomp
+
+perl homocomp \
+	--prefix $prefix \
+	--query $query \
+	--qryadd $query_bed \
+	--db $ref_db \
+	--dbacc $ref_name \
+	--tgtf $target_gtf
+```
+### output from run 2
+
 
 ## other options
