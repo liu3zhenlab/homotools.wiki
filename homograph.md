@@ -13,7 +13,9 @@ perl /homes/liu3zhen/scripts2/homotools/homograph \
 	--genebed $datadir/0_ref/B73.bed \
 	--fasdir $datadir/1_fas
 ```
-	
+
+
+## major output - haplotype alignment graph  
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png" alt="msa" width=450 />
 
 The figure integrates data from multiple sources. From the top to the bottom, three areas are in the figure.
