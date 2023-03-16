@@ -25,7 +25,7 @@ perl homostack \
 ```
 
 ### output plot
-<img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png(https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png)" alt="stackplot" width=450 />
+<img src="https://github.com/liu3zhenlab/homotools/wikiexample/images/hsout.3.alnstack.png" alt="stackplot" width=450 />
 
 ## other options
 
