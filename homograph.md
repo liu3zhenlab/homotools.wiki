@@ -9,5 +9,5 @@ perl /homes/liu3zhen/scripts2/homotools/homograph \
 	--fasdir $datadir/1_fas
 ```
 	
-<img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.msa.png" alt="msa" width=450 />
+<img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png" alt="msa" width=450 />
 	
