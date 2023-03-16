@@ -27,5 +27,28 @@ perl homostack \
 ### output plot
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hsout.3.alnstack.png" alt="stackplot" width=450 />
 
-## other options
+## full usage
+```
+Usage: homostack --query <fasta> --db <blast_db> [options]
+[Options]
+    --seq <file>     fasta file containing a sequence as the query; required
+                     multiple sequences can be input by using --seq multiple times
+    --annot <file>   bed file to highlight regions in query; optional 
+                     [format]:chr start(0-based) end(1-based) label color(R compatible) height(0.01-0.1)
+                     if specified, the number --annot needs to match the number of --seq
+    --identity <num> minimal percentage of identity from 0 to 100 (80)
+    --match <num>    minimal bp match of an alignment (100)
+    --prefix <str>   the output directory and the prefix for output files (hsout)
+    --threads <num>  number of cpus (1)
+    --bandcol <str>  a valid R color name (bisque3)
+    --version        version information
+    --help:          help information.
+```
+
+#### Output from homocomp
+
+```
+Plot of sequential alignments of multiple sequences : <prefix>.3.alnstack.pdf
+```
+
 
