@@ -1,3 +1,7 @@
+The script [**homograph**](homotools/homograph) visualizes alignments of homologous sequences, determines number of haplotypes, and views the haplotype alignment graph.
+
+
+
 
 
 ```
