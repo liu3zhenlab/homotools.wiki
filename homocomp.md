@@ -65,4 +65,51 @@ perl homocomp \
 Here is the alnplot of 2o_homocomp.o2.filt.alnplot.pdf:  
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/2o_homocomp.o2.filt.alnplot.png" alt="alnplot_2" width=450 />
 
-## other options
+## full usage
+
+```
+Usage: homocomp --query <fasta> --db <blast_db> [options]
+[Options]
+    --query <file>   fasta file containing a sequence as the query; required
+    --qryadd <file>  bed file to highlight regions in query; optional 
+    [format, 7 columns separated by Tab]:
+    chr start(0-based) end(1-based) label height(0.01-0.1) strand(+/-) color(R compatible)
+    --db <db_name>   blast database; required
+    --dbacc <str>    accession name of reference database; optional
+    --ref <file>     fasta file of the reference; optional
+                     if not supplied, reference sequences will be extracted from --db
+    --tchr <str>     targeted chromosome or contig; optional
+    --tstart <num>   bp position for the region start; optional
+                     if specified, the value will be used as the left end
+    --tend <num>     bp position for the region end; optional
+                     if specified, the value will be used as the right end
+    --tgtf <file>    the gene annotation GTF file of the target; optional
+    --strand <str>   plus (or +) or minus (or -) (plus)
+    --evalue <str>   maximal E-value (1e-10)
+    --identity <num> minimal percentage of identity from 0 to 100 (80)
+    --match <num>    minimal bp match of an alignment (100)
+    --coverage <num> minimal coverage of the query (0)
+    --repeatdust     remove repetitive blastn alignments if specified
+    --lext <num>     extended bp from the left side (0);
+    --rext <num>     extended bp from the right side (0);
+    --expand <num>   expand scale relative to the query length (10)
+                     e.g., 1kb query, 1kb x 10 extened from both sides will be scanned for the hit range
+    --prefix <str>   the output directory and the prefix for output files (hpout)
+    --threads <num>  number of cpus (1)
+    --noblastn       skip blastn if specified
+    --bandcol <str>  a valid R color name (bisque3)
+    --version        version information
+    --help:          help information.
+```
+
+#### Output from homocomp
+
+Three alignment plots and two dotplots between two sequences are output.
+
+```
+Alignment plot without alignment filtering   : <prefix>.o1.alnplot.pdf
+Alignment plot with alignment filtering      : <prefix>.o2.filt.alnplot.pdf
+Alignment plot with filtered unique alignment: <prefix>.o2.filt.uniq.alnplot.pdf
+Dotplot without alignment filtering          : <prefix>.o3.dotplot.pdf
+Dotplot with alignment filtering             : <prefix>.o4.filt.dotplot.pdf
+```
