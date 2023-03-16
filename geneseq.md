@@ -35,22 +35,6 @@ In addition, two directories were produced. One including GTF and BED files with
 1o_geneseq.5.cdna.highlighted
 ```
 
-## other options
-```
---othergff|o <file> : other GTF/GFF files containing other features (optional)
-                      Note: multiple GTF/GFFs can be input by reusing --othergff
---cds|c <file>      : a fasta file containing coding sequences of the gene (optional)
---cdna|d <file>     : a fasta file containing transcript sequences of the gene (optional)
---protein|a <file>  : a fasta file containing protin sequences of the gene (optional)
-```
-These options are used to supply additional data. If any of them is supplied, the related data matching the gene or transcripts will be extracted.
-
-```
---ext5|e <num>      : bp extension from 5' site (0)
---ext3|x <num>      : bp extension from 3' site (0)
-```
-These two parameters are used to extend the genomic sequence from 5' and/or 3' ends.
-
 ## full usage
 ```
 Usage: geneseq --fas <fasta> --gene <genename> --gtf <GTF> [options]
@@ -72,8 +56,21 @@ Usage: geneseq --fas <fasta> --gene <genename> --gtf <GTF> [options]
   --help|h            : help information
 ```
 
-#### Output from geneseq
+Specifically, below options are used to supply additional data. If any of them is supplied, the related data matching the gene or transcripts will be extracted.  
+```
+--othergff|o <file>
+--cds|c <file>
+--cdna|d <file>
+--protein|a <file>
+```
 
+Below two options are used to extend the genomic sequence from 5' and/or 3' ends.
+```
+--ext5|e <num>      : bp extension from 5' site (0)
+--ext3|x <num>      : bp extension from 3' site (0)
+```
+
+#### Output from geneseq
 ```
 FASTA of gene sequence         : <prefix>.1.<gene>.fasta
 Length of gene sequence        : <prefix>.2.<gene>.length
