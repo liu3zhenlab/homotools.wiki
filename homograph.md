@@ -5,6 +5,16 @@ The script **homograph** visualizes alignments of homologous sequences, determin
 2. a BED file annotating the reference sequence with 7 columns separated by tabs
 3. a directory containing FASTA sequences homologous with the reference sequence
 
+
+## procedure
+1. the input FASTA sequences, the reference sequence and all sequences in the input FASTA directory, are clustered with cd-hit.
+2. Multiple sequence alignment (MSA) is performed.
+3. Determine alignment segments each of which is not split by a gap in each sequence (taxon).
+4. Split segments to sequence blocks by considering all segments in all taxa, by which each block does not span two alignment segments in any taxon.
+5. Identify substitution polymorphisms and determine a consensus sequence at each polymorphic site.
+6. Calculate number of sites polymorphic with consensus sequences in per block in each taxon. The ratio of this number to the total number of polymorphic sites represents the divergence level of the taxon from the consensus at the block, which is referred to as blocktyping.
+7. Collect all data and plot in R.
+
 ## run
 ```
 datadir=wikiexample/1_data/homograph
