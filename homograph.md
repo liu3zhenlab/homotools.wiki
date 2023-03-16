@@ -34,4 +34,15 @@ The figure integrates data from multiple sources. From the top to the bottom, th
 2. Counts of polymorphic sites per alignment block that do not include gaps, which means that only the substitution is considered. The Y-axis unit is at the scale of log10.
 
 3. Plotting of multiple sequence alignment. Each rectangle represents an alignment block without a gap. Light blue represents conserved regions with no substitution polymorphisms. The gradient colors from light yellow to orange indicate the divergent levels from the consensus sequences, from low divergence to high divergence, respectively. Names of taxa are prefixed with cluster groups (c_number).
-	
+
+## full usage
+## homograph
+
+#### Usage
+
+```
+Usage: perl ./homograph --ref <fas> --dir <dir_containing_fasta_files> [options]
+[Options]
+
+```
+
