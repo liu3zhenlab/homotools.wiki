@@ -37,7 +37,7 @@ perl homocomp \
 ```
 Files suffixed with txt are outputs of NUCmer alignments between two sequences. xxx.5b.delta.txt includes raw alignments; xxx.5c.filt.delta.txt includes alignments after filtering based on the input criteria (identity and coverage); xxx.5f.uniq.filt.delta.txt includes unique alignments after filtering based on the input criteria. These alignments are used to produced alnplots and dotplots.
 
-Here is the alnplot of 1o_homocomp.o2.filt.alnplot.pdf:
+Here is the alnplot of 1o_homocomp.o2.filt.alnplot.pdf:  
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/1o_homocomp.o2.filt.alnplot.png" alt="alnplot_1" width=450 />
 
 ## run 2
@@ -62,7 +62,7 @@ perl homocomp \
 	--tgtf $target_gtf
 ```
 ### outputs from run 2 are similar to outputs from run 1
-Here is the alnplot of 2o_homocomp.o2.filt.alnplot.pdf:
+Here is the alnplot of 2o_homocomp.o2.filt.alnplot.pdf:  
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/2o_homocomp.o2.filt.alnplot.png" alt="alnplot_2" width=450 />
 
 ## other options
