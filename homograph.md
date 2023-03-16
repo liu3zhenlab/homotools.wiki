@@ -15,4 +15,6 @@ perl /homes/liu3zhen/scripts2/homotools/homograph \
 ```
 	
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png" alt="msa" width=450 />
+
+
 	
