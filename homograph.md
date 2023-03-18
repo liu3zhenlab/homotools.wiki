@@ -41,8 +41,20 @@ The figure integrates data from multiple sources. From the top to the bottom, th
 #### Usage
 
 ```
-Usage: perl ./homograph --ref <fas> --dir <dir_containing_fasta_files> [options]
-[Options]
-
+Usage: perl homograph --dir <dir_containing_fasta_files> [options]
+    [Options]
+    --fasdir <path>   path to a collection of non-ref fasta files with suffix of .fa, .fas, or .fasta; required
+    --ref <file>      fasta file of the reference sequence; required
+    --genebed <file>  BED file of gene structure using coordinates on --ref; optional
+                      the BED file must have 7 columns separated by TAB:
+                        1. seqname 2. start(0-based) 3. end(1-based) 4. label
+                        5. height(0.01-0.1) 6. strand(+/-) 7. color(R compatible)
+    --cdhitpara <str> parameters for cd-hit-est (-g 1 -s 0.8 -c 0.8 -r 0)
+    --msatool <str>   software tool for multiple sequencee alignment: clustalo, muscle, or mafft (clustalo)
+    --threads <num>   number of threads (1)
+    --prefix <str>    prefix of outputs (hgout)
+    --title <str>     label to add as the title of the output haplotype figure (Alignmens of multiple sequences)
+    --version         version information
+    --help:           help information
 ```
 
