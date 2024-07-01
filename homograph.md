@@ -8,7 +8,7 @@ The script **homograph** visualizes alignments of homologous sequences, determin
 
 ## procedure
 1. the input FASTA sequences, the reference sequence and all sequences in the input FASTA directory, are clustered with cd-hit.
-2. Multiple sequence alignment (MSA) is performed.
+2. Multiple sequence alignment (MSA) is performed, which may take a while to complete.
 3. Determine alignment segments each of which is not split by a gap in each sequence (taxon).
 4. Split segments to sequence blocks by considering all segments in all taxa. Each block does not span two alignment segments in any taxon.
 5. Identify substitution polymorphisms and determine a consensus sequence at each polymorphic site.
@@ -28,12 +28,17 @@ perl /homes/liu3zhen/scripts2/homotools/homograph \
 ## major output - haplotype alignment graph  
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/hgout.5.msa.png" alt="msa" width=450 />
 
-The figure integrates data from multiple sources. From the top to the bottom, three areas are in the figure.
+The figure (\*.6.msa.pdf) integrates data from multiple sources. From the top to the bottom, three areas are in the figure.
 1. Rectangles stand for features (e.g., exon and CDS) annotated in the BED input based on the alignment coordinates. Colors are defined in the input BED. The underlying orange lines indicated the range of each feature, which could be split by a gap in the alignment.
 
 2. Counts of polymorphic sites per alignment block that do not include gaps, which means that only the substitution is considered. The Y-axis unit is at the scale of log10.
 
 3. Plotting of multiple sequence alignment. Each rectangle represents an alignment block without a gap. Light blue represents conserved regions with no substitution polymorphisms. The gradient colors from light yellow to orange indicate the divergent levels from the consensus sequences, from low divergence to high divergence, respectively. Names of taxa are prefixed with cluster groups (c_number).
+
+## other outputs - haplotype sequences and a genotyping table
+1. A fasta file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
+
+2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence name in the fasta file.
 
 ## full usage
 ## homograph
