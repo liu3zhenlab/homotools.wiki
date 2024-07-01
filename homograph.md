@@ -40,7 +40,7 @@ The figure (\*.6.msa.pdf) integrates data from multiple sources. From the top to
 1. A FASTA file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/fasta.png" alt="msa" width=550 />
 
-2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence names in the FASTA file. For example, the sequence of the B0_1 genotype in the following table can be extracted from the FASTA file. 
+2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence names in the FASTA file. For example, the sequence of the B0_1 genotype in the following table can be extracted from the FASTA file. "Num_haplotype" indicates the number of haplotypes, including the absence (-) haplotype, in the examined  individuals. A block with the Num_haplotype of 1 represents a conserved region with no polymorphisms. 
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/blockgeno.png" alt="msa" width=550 />
 
 ## full usage
