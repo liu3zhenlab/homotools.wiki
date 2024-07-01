@@ -40,7 +40,7 @@ The figure (\*.6.msa.pdf) integrates data from multiple sources. From the top to
 ## other outputs - haplotype sequences and a genotyping table
 1. A FASTA file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
 
-2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence name in the FASTA file.
+2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence names in the FASTA file.
 
 ## full usage
 ## homograph
