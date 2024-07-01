@@ -5,7 +5,6 @@ The script **homograph** visualizes alignments of homologous sequences, determin
 2. a BED file annotating the reference sequence with 7 columns separated by tabs
 3. a directory containing FASTA sequences homologous with the reference sequence
 
-
 ## procedure
 1. the input FASTA sequences, the reference sequence and all sequences in the input FASTA directory, are clustered with cd-hit.
 2. Multiple sequence alignment (MSA) is performed, which may take a while to complete.
@@ -41,8 +40,7 @@ The figure (\*.6.msa.pdf) integrates data from multiple sources. From the top to
 1. A FASTA file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/fasta.png" alt="msa" width=450 />
 
-2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence names in the FASTA file.
-
+2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence names in the FASTA file. For example, the sequence of the B0_1 genotype in the following table can be extracted from the FASTA file. 
 <img src="https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/blockgeno.png" alt="msa" width=550 />
 
 ## full usage
