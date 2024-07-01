@@ -19,7 +19,7 @@ The script **homograph** visualizes alignments of homologous sequences, determin
 ## run
 ```
 datadir=wikiexample/1_data/homograph
-perl /homes/liu3zhen/scripts2/homotools/homograph \
+perl homograph \
 	--ref $datadir/0_ref/B73.fasta \
 	--genebed $datadir/0_ref/B73.bed \
 	--fasdir $datadir/1_fas
