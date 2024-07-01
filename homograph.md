@@ -14,6 +14,8 @@ The script **homograph** visualizes alignments of homologous sequences, determin
 5. Identify substitution polymorphisms and determine a consensus sequence at each polymorphic site.
 6. Calculate number of sites polymorphic with consensus sequences in per block in each taxon. The ratio of this number to the total number of polymorphic sites represents the divergence level of the taxon from the consensus at the block, which is referred to as blocktyping.
 7. Collect all data and plot in R.
+8. Out put sequences of haplotype blocks to a FASTA file. 
+9. Determine genotyping results of each haplotype block.  
 
 ## run
 ```
@@ -36,9 +38,9 @@ The figure (\*.6.msa.pdf) integrates data from multiple sources. From the top to
 3. Plotting of multiple sequence alignment. Each rectangle represents an alignment block without a gap. Light blue represents conserved regions with no substitution polymorphisms. The gradient colors from light yellow to orange indicate the divergent levels from the consensus sequences, from low divergence to high divergence, respectively. Names of taxa are prefixed with cluster groups (c_number).
 
 ## other outputs - haplotype sequences and a genotyping table
-1. A fasta file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
+1. A FASTA file (\*.7.block.haplotype.fasta) contains sequences of all haplotype blocks.
 
-2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence name in the fasta file.
+2. A table file (\*.8.block.genotype.txt) includes individual genotypes of each haplotype block. The genotype of "-" represents the absence of sequences. Other genotype names match sequence name in the FASTA file.
 
 ## full usage
 ## homograph
