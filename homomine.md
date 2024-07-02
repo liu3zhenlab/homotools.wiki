@@ -10,21 +10,22 @@ The script homomine search for a homologous sequence and annotate all variants.
 **Note**: all file suffix are fixed. 
 3. a directory storing target genomic data
    - a FASTA genome sequence, required (<target>.fasta)
-   - a BLAST+ database of <target.fast>, required (<target>.fasta.n*)
+   - a BLAST+ database of <target.fast>, required (a set of <target>.fasta.n*)
    - a GTF gene annotation file, required (<target>.gtf)
-   - A TE annotation file, optional (<target>.te.gff3)
+   - A TE annotation file, optional (<target>.TE.gff3)
 
 ## procedure
 
 ## run
 ```
+qrygene=Zm00001eb000510
+datadir=wikiexample/1_data/homomine
 perl homomine \
   --qrygene $qrygene \
-  --qrydir ~/references/maizeCurGenomes/DBs/B73-5.0 \
-  --qrybase B73-5.0 \
-  --tgtdir ~/references/maizeCurGenomes/DBs/A188v1 \
-  --tgtbase A188v1 \
-  --cleanup
+  --qrydir $datadir/B73 \
+  --qrybase B73 \
+  --tgtdir $datadir/A188 \
+  --tgtbase A188
 ```
 
 ## major output - a HTML output
