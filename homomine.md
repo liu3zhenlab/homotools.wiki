@@ -6,7 +6,7 @@ The script homomine search for a homologous sequence and annotate all variants.
    - a FASTA genome sequence, required (\<query\>.fasta)
    - a BLAST+ database of <query.fast>, required (\<query\>.fasta.n*)
    - a GTF gene annotation file, required (\<query\>.gtf)
-   - A TE annotation file, optional (\<query\>.TE.gff3) 
+   - A TE annotation file, optional (\<query\>.TE.gff3)  
 **Note**: all file suffix are fixed. 
 3. a directory storing target genomic data
    - a FASTA genome sequence, required (\<target\>.fasta)
