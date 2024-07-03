@@ -16,6 +16,8 @@ The script homomine search for a homologous sequence and annotate all variants.
    - A TE annotation file, optional (\<target\>.TE.gff3)
 
 ## procedure
+1. Extract the gene sequence and the gene structure for the input gene ID
+2. Search for the best homolog in a targeted genome, identify and annotate polymorphisms, including SNP, INDEL, and structural variation (SV)
 
 ## run
 ```
