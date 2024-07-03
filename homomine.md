@@ -32,4 +32,4 @@ perl homomine \
 ```
 
 ## major output - a HTML output
-An example HTML output can be view [here](wikiexample/images/Zm00001eb000510.homomine.report.html).
+An example HTML output can be view [here](https://github.com/liu3zhenlab/homotools/blob/main/wikiexample/images/Zm00001eb000510.homomine.report.html).
