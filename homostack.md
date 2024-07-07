@@ -29,16 +29,21 @@ perl homostack \
 
 ## full usage
 ```
-Usage: homostack --query <fasta> --db <blast_db> [options]
+Usage: perl ../homostack --seq <fasta> --annot <annot_file> [options]
 [Options]
     --seq <file>     fasta file containing a sequence as the query; required
                      multiple sequences can be input by using --seq multiple times
-    --annot <file>   bed file to highlight regions in query; optional 
-                     [format]:chr start(0-based) end(1-based) label color(R compatible) height(0.01-0.1)
-                     if specified, the number --annot needs to match the number of --seq
+    --annot <file>   bed file to highlight regions in query; required
+                     [format, 7 columns separated by Tab]:
+                     chr start(0-based) end(1-based) label height(0.01-0.1) strand(+/-) color(R compatible)
+                     [NOTE]: the number --annot needs to match the number of --seq;
+                     they will be paired by their order, i.e., 1st --seq paired with 1st --annot;
+                     if some --annot has no data, input "none".
     --identity <num> minimal percentage of identity from 0 to 100 (80)
     --match <num>    minimal bp match of an alignment (100)
     --prefix <str>   the output directory and the prefix for output files (hsout)
+    --minident <num> lowest identity for plotting color scaling, 0-100 or auto (auto)
+    --maxident <num> highest identity for plotting color scaling, 0-100 or auto (auto)
     --threads <num>  number of cpus (1)
     --bandcol <str>  a valid R color name (bisque3)
     --version        version information
