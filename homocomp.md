@@ -14,7 +14,7 @@ If the query sequence is from a gene, [**geneseq**](homotools/geneseq) can help 
 ### scripts of run 1
 ```
 query=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
-ref_db=wikiexample/1_data/blastDB/A188
+ref_db=wikiexample/1_data/blastDB/A188.fasta
 prefix=1o_homocomp
 
 perl homocomp \
@@ -48,7 +48,7 @@ We can supply a GTF gene annotation file by using --tgtf to allow to find the be
 ```
 query=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
 query_bed=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.4.pos.adjusted.gtf.bed/Zm00001eb001720_T001.adjusted.bed
-ref_db=wikiexample/1_data/blastDB/A188
+ref_db=wikiexample/1_data/blastDB/A188.fasta
 ref_name=A188
 target_gtf=wikiexample/1_data/gtf/A188.gtf
 prefix=2o_homocomp
