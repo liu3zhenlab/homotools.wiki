@@ -17,7 +17,7 @@ query=wikiexample/2_geneseq/1o_geneseq/1o_geneseq.1.Zm00001eb001720.fasta
 ref_db=wikiexample/1_data/blastDB/A188.fasta
 prefix=1o_homocomp
 
-perl homocomp \
+perl ../../homocomp \
 	--prefix $prefix \
 	--query $query \
 	--db $ref_db
@@ -53,7 +53,7 @@ ref_name=A188
 target_gtf=wikiexample/1_data/gtf/A188.gtf
 prefix=2o_homocomp
 
-perl homocomp \
+perl ../../homocomp \
 	--prefix $prefix \
 	--query $query \
 	--qryadd $query_bed \
