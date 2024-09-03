@@ -18,7 +18,7 @@ bed02=/wikiexample/1_data/mads69/B97/MAD69/MAD69.2.transcripts/Zm00018ab147610_T
 seq03=/wikiexample/1_data/mads69/Ms71/MAD69/MAD69.3.Zm00035ab147480.fasta
 bed03=/wikiexample/1_data/mads69/Ms71/MAD69/MAD69.2.transcripts/Zm00035ab147480_T001.adjusted.bed
 
-perl homostack \
+perl ../../homostack \
     --seq $seq01 --annot $bed01 \
     --seq $seq02 --annot $bed02 \
     --seq $seq03 --annot $bed03
