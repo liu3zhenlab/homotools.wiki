@@ -15,7 +15,7 @@ source_gtf=../1_data/gtf/B73.gtf
 source_seq_dir=1o_geneseq
 
 # fas extraction
-../../../geneseq \
+perl ../../geneseq \
     --fas $source_ref \
     --gtf $source_gtf \
     --gene $gene \
