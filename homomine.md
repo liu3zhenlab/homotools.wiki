@@ -23,7 +23,7 @@ The script homomine search for a homologous sequence and annotate all variants.
 ```
 qrygene=Zm00001eb000510
 datadir=wikiexample/1_data/homomine
-perl homomine \
+perl ../../homomine \
   --qrygene $qrygene \
   --qrydir $datadir/B73 \
   --qrybase B73 \
