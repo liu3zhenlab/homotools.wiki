@@ -4,7 +4,13 @@ The script homostack visualizes alignments among multiple homologous sequences.
 1. multiple query sequences
 2. BED files with highlight regions (optional)
    [format, 7 columns separated by Tab]:
-   chr start(0-based) end(1-based) label height(0.01-0.1) strand(+/-) color(R compatible)
+   1) chr
+   2) start(0-based)
+   3) end(1-based)
+   4) label
+   5) height(e.g., 0.1)
+   6) strand(+/-)
+   7) color(R compatible)
 
 ## example
 
